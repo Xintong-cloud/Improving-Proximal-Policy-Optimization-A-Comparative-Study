@@ -1,0 +1,9 @@
+Method,CP Final,CP Best,CP vs Ref,LL Final,LL Best,LL vs Ref Final,LL vs Ref Best,Verdict
+Original (Baseline),471.10,475.56,+0.00,158.27,174.61,0.00,0.00,📌 REFERENCE
+1_LargerNetwork,333.86,426.79,-137.24,128.20,181.30,-30.07,+6.69,⚠️  Worse
+2_AdaptiveEpsilon,443.62,457.30,-27.48,-15.90,25.88,-174.17,-148.73,⚠️  Worse
+3_ValueClip,369.38,429.78,-101.72,35.95,117.73,-122.32,-56.88,⚠️  Worse
+4_RewardScaling,9.36,40.00,-461.74,FAILED,FAILED,N/A,N/A,❌ FAILED
+5_NoEntropy,369.27,475.56,-101.83,79.00,82.16,-79.27,-92.45,⚠️  Worse
+6_GradAccumulation,463.65,468.64,-7.45,173.19,181.17,+14.92,+6.56,🏆 BEST
+7_HigherLR,475.56,475.56,+4.46,92.92,122.93,-65.35,-51.68,✅ Good

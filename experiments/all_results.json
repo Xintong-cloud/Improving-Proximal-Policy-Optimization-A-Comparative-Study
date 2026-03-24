@@ -1,0 +1,106 @@
+{
+  "original": {
+    "description": "\u539f\u59cb PPO (Baseline)",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 471.1,
+      "best_avg": 475.56
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": 158.27,
+      "best_avg": 174.61
+    }
+  },
+  "1_larger_network": {
+    "description": "Larger Network (hidden=256)",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 333.86,
+      "best_avg": 426.79
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": 128.2,
+      "best_avg": 181.3
+    }
+  },
+  "2_adaptive_epsilon": {
+    "description": "Adaptive Epsilon Clipping",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 443.62,
+      "best_avg": 457.3
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": -15.9,
+      "best_avg": 25.88
+    }
+  },
+  "3_value_clip": {
+    "description": "Separate Critic + Value Clipping",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 369.38,
+      "best_avg": 429.78
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": 35.95,
+      "best_avg": 117.73
+    }
+  },
+  "4_reward_scaling": {
+    "description": "Reward Normalization",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 9.36,
+      "best_avg": 40.0
+    },
+    "lunar": {
+      "ran": false,
+      "final_avg": null,
+      "best_avg": null
+    }
+  },
+  "5_no_entropy": {
+    "description": "No Entropy Bonus",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 369.27,
+      "best_avg": 475.56
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": 79.0,
+      "best_avg": 82.16
+    }
+  },
+  "6_gradient_accumulation": {
+    "description": "Gradient Accumulation + More Epochs",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 463.65,
+      "best_avg": 468.64
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": 173.19,
+      "best_avg": 181.17
+    }
+  },
+  "7_higher_lr": {
+    "description": "Higher Learning Rate (1e-3)",
+    "cartpole": {
+      "ran": true,
+      "final_avg": 475.56,
+      "best_avg": 475.56
+    },
+    "lunar": {
+      "ran": true,
+      "final_avg": 92.92,
+      "best_avg": 122.93
+    }
+  }
+}
